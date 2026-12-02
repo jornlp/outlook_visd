@@ -9,9 +9,9 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="VISD Signature"/>
   <Description DefaultValue="Use your VISD signature when replying to a message categorized VISD."/>
-  <IconUrl DefaultValue="https://jorn.lapon.eu/outlook-visd/icon-64.png"/>
-  <HighResolutionIconUrl DefaultValue="https://jorn.lapon.eu/outlook-visd/icon-128.png"/>
-  <SupportUrl DefaultValue="https://jorn.lapon.eu/outlook-visd/pane.html"/>
+  <IconUrl DefaultValue="https://jorn.lapon.eu/outlook_visd/icon-64.png"/>
+  <HighResolutionIconUrl DefaultValue="https://jorn.lapon.eu/outlook_visd/icon-128.png"/>
+  <SupportUrl DefaultValue="https://jorn.lapon.eu/outlook_visd/pane.html"/>
   <Hosts>
     <Host Name="Mailbox"/>
   </Hosts>
@@ -23,7 +23,7 @@
   <FormSettings>
     <Form xsi:type="ItemRead">
       <DesktopSettings>
-        <SourceLocation DefaultValue="https://jorn.lapon.eu/outlook-visd/pane.html"/>
+        <SourceLocation DefaultValue="https://jorn.lapon.eu/outlook_visd/pane.html"/>
         <RequestedHeight>300</RequestedHeight>
       </DesktopSettings>
     </Form>
@@ -79,14 +79,14 @@
       </Hosts>
       <Resources>
         <bt:Images>
-          <bt:Image id="Icon.16" DefaultValue="https://jorn.lapon.eu/outlook-visd/icon-16.png"/>
-          <bt:Image id="Icon.32" DefaultValue="https://jorn.lapon.eu/outlook-visd/icon-32.png"/>
-          <bt:Image id="Icon.80" DefaultValue="https://jorn.lapon.eu/outlook-visd/icon-80.png"/>
+          <bt:Image id="Icon.16" DefaultValue="https://jorn.lapon.eu/outlook_visd/icon-16.png"/>
+          <bt:Image id="Icon.32" DefaultValue="https://jorn.lapon.eu/outlook_visd/icon-32.png"/>
+          <bt:Image id="Icon.80" DefaultValue="https://jorn.lapon.eu/outlook_visd/icon-80.png"/>
         </bt:Images>
         <bt:Urls>
-          <bt:Url id="Pane.Html" DefaultValue="https://jorn.lapon.eu/outlook-visd/pane.html"/>
-          <bt:Url id="Reply.Html" DefaultValue="https://jorn.lapon.eu/outlook-visd/runtime.html"/>
-          <bt:Url id="Reply.Js" DefaultValue="https://jorn.lapon.eu/outlook-visd/reply.js"/>
+          <bt:Url id="Pane.Html" DefaultValue="https://jorn.lapon.eu/outlook_visd/pane.html"/>
+          <bt:Url id="Reply.Html" DefaultValue="https://jorn.lapon.eu/outlook_visd/runtime.html"/>
+          <bt:Url id="Reply.Js" DefaultValue="https://jorn.lapon.eu/outlook_visd/reply.js"/>
         </bt:Urls>
         <bt:ShortStrings>
           <bt:String id="Pane.Label" DefaultValue="VISD Signature"/>
