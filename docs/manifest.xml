@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+  xsi:type="MailApp">
+  <Id>6c066215-5cd3-4f82-a549-f557950cbfd9</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>VISD Signature</ProviderName>
+  <DefaultLocale>en-US</DefaultLocale>
+  <DisplayName DefaultValue="VISD Signature"/>
+  <Description DefaultValue="Use your VISD signature when replying to a message categorized VISD."/>
+  <IconUrl DefaultValue="https://jorn.lapon.eu/outlook-visd/icon-64.png"/>
+  <HighResolutionIconUrl DefaultValue="https://jorn.lapon.eu/outlook-visd/icon-128.png"/>
+  <SupportUrl DefaultValue="https://jorn.lapon.eu/outlook-visd/pane.html"/>
+  <Hosts>
+    <Host Name="Mailbox"/>
+  </Hosts>
+  <Requirements>
+    <Sets DefaultMinVersion="1.14">
+      <Set Name="Mailbox"/>
+    </Sets>
+  </Requirements>
+  <FormSettings>
+    <Form xsi:type="ItemRead">
+      <DesktopSettings>
+        <SourceLocation DefaultValue="https://jorn.lapon.eu/outlook-visd/pane.html"/>
+        <RequestedHeight>300</RequestedHeight>
+      </DesktopSettings>
+    </Form>
+  </FormSettings>
+  <Permissions>ReadWriteMailbox</Permissions>
+  <Rule xsi:type="ItemIs" ItemType="Message" FormType="Read"/>
+  <DisableEntityHighlighting>true</DisableEntityHighlighting>
+  <VersionOverrides xmlns="http://schemas.microsoft.com/office/mailappversionoverrides" xsi:type="VersionOverridesV1_0">
+    <VersionOverrides xmlns="http://schemas.microsoft.com/office/mailappversionoverrides/1.1" xsi:type="VersionOverridesV1_1">
+      <Requirements>
+        <bt:Sets DefaultMinVersion="1.14">
+          <bt:Set Name="Mailbox"/>
+        </bt:Sets>
+      </Requirements>
+      <Hosts>
+        <Host xsi:type="MailHost">
+          <Runtimes>
+            <Runtime resid="Reply.Html">
+              <Override type="javascript" resid="Reply.Js"/>
+            </Runtime>
+          </Runtimes>
+          <DesktopFormFactor>
+            <ExtensionPoint xsi:type="MessageReadCommandSurface">
+              <OfficeTab id="TabDefault">
+                <Group id="VisdSignatureGroup">
+                  <Label resid="Pane.Label"/>
+                  <Control xsi:type="Button" id="VisdSignatureSettings">
+                    <Label resid="Pane.Label"/>
+                    <Supertip>
+                      <Title resid="Pane.Label"/>
+                      <Description resid="Pane.Tooltip"/>
+                    </Supertip>
+                    <Icon>
+                      <bt:Image size="16" resid="Icon.16"/>
+                      <bt:Image size="32" resid="Icon.32"/>
+                      <bt:Image size="80" resid="Icon.80"/>
+                    </Icon>
+                    <Action xsi:type="ShowTaskpane">
+                      <SourceLocation resid="Pane.Html"/>
+                    </Action>
+                  </Control>
+                </Group>
+              </OfficeTab>
+            </ExtensionPoint>
+            <ExtensionPoint xsi:type="LaunchEvent">
+              <LaunchEvents>
+                <LaunchEvent Type="OnNewMessageCompose" FunctionName="applyVisdOnReply"/>
+              </LaunchEvents>
+              <SourceLocation resid="Reply.Html"/>
+            </ExtensionPoint>
+          </DesktopFormFactor>
+        </Host>
+      </Hosts>
+      <Resources>
+        <bt:Images>
+          <bt:Image id="Icon.16" DefaultValue="https://jorn.lapon.eu/outlook-visd/icon-16.png"/>
+          <bt:Image id="Icon.32" DefaultValue="https://jorn.lapon.eu/outlook-visd/icon-32.png"/>
+          <bt:Image id="Icon.80" DefaultValue="https://jorn.lapon.eu/outlook-visd/icon-80.png"/>
+        </bt:Images>
+        <bt:Urls>
+          <bt:Url id="Pane.Html" DefaultValue="https://jorn.lapon.eu/outlook-visd/pane.html"/>
+          <bt:Url id="Reply.Html" DefaultValue="https://jorn.lapon.eu/outlook-visd/runtime.html"/>
+          <bt:Url id="Reply.Js" DefaultValue="https://jorn.lapon.eu/outlook-visd/reply.js"/>
+        </bt:Urls>
+        <bt:ShortStrings>
+          <bt:String id="Pane.Label" DefaultValue="VISD Signature"/>
+        </bt:ShortStrings>
+        <bt:LongStrings>
+          <bt:String id="Pane.Tooltip" DefaultValue="Set up your VISD reply signature."/>
+        </bt:LongStrings>
+      </Resources>
+    </VersionOverrides>
+  </VersionOverrides>
+</OfficeApp>

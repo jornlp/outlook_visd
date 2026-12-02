@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VISD Signature</title>
+  <link rel="stylesheet" href="pane.css">
+  <script src="https://officeapis.public.onecdn.static.microsoft/1/office.js"></script>
+  <script defer src="pane.js"></script>
+</head>
+<body>
+  <main>
+    <h1>VISD Signature</h1>
+    <p id="startup" role="status">Open VISD Signature from an Outlook message.</p>
+    <div id="workspace" hidden>
+      <section aria-labelledby="signature-title">
+        <h2 id="signature-title">Reply signature</h2>
+        <p>Copy your existing VISD signature from Outlook and paste it here.</p>
+        <div id="signature" contenteditable="true" role="textbox"
+          aria-label="VISD signature" aria-multiline="true" spellcheck="false"></div>
+        <button id="save" type="button">Save signature</button>
+        <p id="signature-status" role="status"></p>
+      </section>
+      <section aria-labelledby="connect-title">
+        <h2 id="connect-title">Microsoft 365</h2>
+        <p>Connect once so the add-in can check the original message’s categories when you reply.</p>
+        <button id="connect" type="button">Connect Microsoft 365</button>
+        <p id="connection-status" role="status"></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

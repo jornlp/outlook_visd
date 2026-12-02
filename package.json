@@ -1,0 +1,17 @@
+{
+  "name": "outlook-visd",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:pages": "node scripts/build.mjs config.pages.json docs",
+    "start": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@azure/msal-browser": "4.29.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
